@@ -1,0 +1,5 @@
+<Bindings>
+  <Binding name="CURIOSITY_OPEN" header="CURIOSITY" category="ADDONS">
+    Curiosity_QuickOpen()
+  </Binding>
+</Bindings>
