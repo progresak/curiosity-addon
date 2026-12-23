@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Curiosity
 ## Notes: Chat with an AI in game. Needs the Curiosity companion running on this PC.
-## Version: 0.10.0
+## Version: 0.11.0
 ## SavedVariables: CuriosityDB
 
 RingInfo.lua

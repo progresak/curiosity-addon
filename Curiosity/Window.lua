@@ -287,7 +287,7 @@ function Window:ShowSetup(toggle)
   selectLink:SetText("Select address")
   selectLink:SetScript("OnClick", function() box:SetFocus(); box:HighlightText() end)
   line(165, "GameFontHighlightSmall", "Copy with Ctrl+C or Cmd+C. Paste in your browser.")
-  line(193, "GameFontNormal", "Finish setup in the app, then restart WoW.")
+  line(193, "GameFontNormal", "Finish setup, then type /reload out of combat.")
   f:Show()
 end
 
